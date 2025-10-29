@@ -1,0 +1,161 @@
+.# .gitignore for Node.js project
+# Generated and migrated from existing `.git.ignore` (if present).
+
+# Dependencies
+/node_modules/
+/.pnp/
+.pnp.js
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+out/
+lib/
+tmp/
+temp/
+.cache/
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage and test output
+coverage/
+coverage-final.json
+nyc_output/
+
+# Environment and secrets
+.env
+.env.*.local
+.env.local
+.env.production
+.env.test
+.env.docker
+secrets.*
+*.key
+*.pem
+*.crt
+*.p12
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.project
+*.classpath
+*.settings/
+
+# Lockfiles (optional - typically committed)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Database
+*.sqlite
+*.db
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+
+# Misc
+*.tgz
+*.log.*
+.cache/
+jest.config.*.js
+
+# End of generated .gitignore# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Build output
+dist/
+build/
+out/
+lib/
+tmp/
+temp/
+.cache/
+
+# Runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+nyc_output/
+
+# Environment and secrets
+.env
+.env.*.local
+.env.local
+.env.production
+.env.test
+secrets.*
+*.key
+*.pem
+*.crt
+*.p12
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.project
+*.classpath
+*.settings/
+
+# Lockfiles (optional: keep if you want deterministic installs)
+# package-lock.json
+# yarn.lock
+
+# Database
+*.sqlite
+*.db
+*.sqlite3
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+.env.docker
+
+# Misc
+coverage/
+coverage-final.json
+jest.config.*.js
+.cache/
+*.tgz
+*.log.*
